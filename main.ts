@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Television remote control (plastic, circa 2026): a handheld panel of forty-seven buttons, of which the household used three — to summon moving pictures onto a wall screen — while the rest were pressed only in darkness, by accident, at the most important moment of the film.";
+  "Television remote control (plastic, circa 2026): a handheld panel of forty-seven buttons of which the household used only three, to summon moving pictures onto a wall screen; the rest were pressed solely in darkness, by accident, at the most important moment of the film.";
 
 // The gate requires 1-280 UTF-8 characters, not only whitespace.
 if (LINE.length < 1 || LINE.length > 280 || LINE.trim().length === 0) {
